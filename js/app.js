@@ -1,5 +1,5 @@
 /* =========================================================
-   المعلم نور — التطبيق
+   المعلم خالد — التطبيق
    ========================================================= */
 (function () {
   'use strict';
@@ -93,7 +93,7 @@
     SFX.star();
   }
 
-  /* ---------- المعلم نور (البومة) ---------- */
+  /* ---------- المعلم خالد (البومة) ---------- */
   const OWL = `<svg class="owl" viewBox="0 0 120 132" aria-hidden="true">
     <ellipse cx="60" cy="127" rx="30" ry="4.5" fill="rgba(30,27,75,.13)"/>
     <g class="body-g">
@@ -481,7 +481,7 @@
       ui.title('شاهد المقطع', '🎬 فيديو');
       const scene = h('div', { class: 'scene' });
       for (let i = 0; i < 2; i++) scene.append(h('div', { class: 'cloud', style: `top:${18 + i * 26}%;animation-delay:${-i * 8}s` }));
-      scene.append(h('div', { class: 'badge-live' }, 'المعلم نور'));
+      scene.append(h('div', { class: 'badge-live' }, 'المعلم خالد'));
       const st = h('div', { class: 'stage-in' }); scene.append(st);
       const rep = h('button', { class: 'icon-btn rep', 'aria-label': 'إعادة' }, '🔁');
       scene.append(rep);
@@ -625,7 +625,7 @@
       const p = a.p;
       ui.title(`صوت جديد: ${p.title}`, '🧩 حروف مركبة');
       const scene = h('div', { class: 'scene' });
-      scene.append(h('div', { class: 'cloud', style: 'top:15%' }), h('div', { class: 'badge-live' }, 'المعلم نور'));
+      scene.append(h('div', { class: 'cloud', style: 'top:15%' }), h('div', { class: 'badge-live' }, 'المعلم خالد'));
       const st = h('div', { class: 'stage-in' }); scene.append(st);
       const rep = h('button', { class: 'icon-btn rep' }, '🔁'); scene.append(rep);
       ui.body.append(scene);
@@ -669,7 +669,7 @@
       const p = a.p;
       ui.title(`كلمات فيها ${p.title}`, '🎬 فيديو');
       const scene = h('div', { class: 'scene', style: 'min-height:300px' });
-      scene.append(h('div', { class: 'cloud', style: 'top:12%' }), h('div', { class: 'badge-live' }, 'المعلم نور'));
+      scene.append(h('div', { class: 'cloud', style: 'top:12%' }), h('div', { class: 'badge-live' }, 'المعلم خالد'));
       const st = h('div', { class: 'stage-in' }); scene.append(st);
       const rep = h('button', { class: 'icon-btn rep' }, '🔁'); scene.append(rep);
       const grid = h('div', { class: 'options', style: 'margin-top:14px' });
@@ -771,7 +771,7 @@
       ui.title('شاهد واستمع للجملة', '🎬 فيديو');
       const scene = h('div', { class: 'scene' });
       for (let i = 0; i < 2; i++) scene.append(h('div', { class: 'cloud', style: `top:${14 + i * 22}%;animation-delay:${-i * 9}s` }));
-      scene.append(h('div', { class: 'badge-live' }, 'المعلم نور'));
+      scene.append(h('div', { class: 'badge-live' }, 'المعلم خالد'));
       const st = h('div', { class: 'stage-in' }); scene.append(st);
       const rep = h('button', { class: 'icon-btn rep' }, '🔁'); scene.append(rep);
       const under = h('div', { class: 'card', style: 'margin-top:12px' });
@@ -1111,13 +1111,13 @@
     const hero = h('section', { class: 'hero' },
       ...['A', 'b', 'C', 'th', 'sh'].map((c, i) => h('span', { class: 'float-l', style: `font-size:${50 + i * 12}px;left:${8 + i * 19}%;top:${10 + (i % 3) * 30}%;animation-delay:${-i}s` }, c)),
       h('div', null,
-        h('h1', null, 'تعلّم الإنجليزية مع ', h('span', { style: 'color:#fde68a' }, 'المعلم نور')),
+        h('h1', null, 'تعلّم الإنجليزية مع ', h('span', { style: 'color:#fde68a' }, 'المعلم خالد')),
         h('p', null, 'معلمك الخاص يدرّبك على قراءة الإنجليزية وكتابتها ونطقها خطوة بخطوة: بالصوت، والمايكروفون، والكتابة بإصبعك، مع النطق والمعنى بالعربية تحت كل كلمة.'),
         h('div', { class: 'chips' }, ['مجاني 100%', 'يعمل على كل الأجهزة', 'يحفظ تقدمك', 'نطق بصوت بشري'].map(c => h('span', { class: 'chip' }, c))),
         h('button', { class: 'btn big sun', onclick: start }, '🚀 ابدأ رحلتك الآن')),
       owl('a-bob'));
     app.append(h('div', { class: 'landing screen-in' }, hero,
-      h('h2', { class: 'section-title' }, 'لماذا المعلم نور؟'),
+      h('h2', { class: 'section-title' }, 'لماذا المعلم خالد؟'),
       h('div', { class: 'features' },
         feat('🔊', 'استمع وانطق', 'نطق إنجليزي واضح لكل حرف وكلمة وجملة، والمعلم يستمع لنطقك عبر المايكروفون ويصححه.'),
         feat('✍️', 'اكتب بإصبعك', 'تتبّع الحروف على الشاشة أو بالقلم، واكتب الكلمات والجمل التي تسمعها.'),
@@ -1132,7 +1132,7 @@
         tl('#10b981', 'المرحلة الثالثة', '💬 الجمل', 'قراءة جمل كاملة وكتابتها وفهم معناها، مع إملاء وترتيب كلمات.'),
         tl('#f59e0b', 'المرحلة الرابعة', '🔒 قريباً', 'تُفتح بعد إتقان المراحل الثلاث.')),
       h('div', { class: 'cta-bar' }, h('button', { class: 'btn big', onclick: start }, 'ابدأ الآن مجاناً ←')),
-      h('footer', null, 'المعلم نور — منصة تعليمية مجانية · صُممت لرواد وإياد 💜')));
+      h('footer', null, 'المعلم خالد — منصة تعليمية مجانية · صُممت لرواد وإياد 💜')));
   }
 
   /* ---------- الإعداد الأول ---------- */
@@ -1212,7 +1212,7 @@
   function showInstall() {
     const done = () => { S.settings.onboarded = true; S.saveSettings(); showMicTest(); };
     if (standalone()) return done();
-    const w = screen(h('div', { class: 'center' }, h('div', { style: 'font-size:4em' }, '📲'), h('div', { class: 'title-xl' }, 'ثبّت المعلم نور على جهازك'),
+    const w = screen(h('div', { class: 'center' }, h('div', { style: 'font-size:4em' }, '📲'), h('div', { class: 'title-xl' }, 'ثبّت المعلم خالد على جهازك'),
       h('p', null, 'التثبيت على الشاشة الرئيسية يجعل التطبيق يفتح بلمسة واحدة، ويحافظ على تقدّمك محفوظاً دائماً.')));
     if (isIOS) w.append(h('div', { class: 'install-steps' },
       h('div', null, h('b', { class: 'n' }, '1'), h('span', null, 'افتح الرابط في متصفح Safari')),
@@ -1267,13 +1267,13 @@
     const allDone = !nu;
     const w = screen();
     w.append(h('div', { class: 'topbar' },
-      h('div', { class: 'who' }, h('div', { class: 'av' }, s.avatar || st.avatars[0]), h('div', null, h('b', null, st.name), h('div', { class: 'subtle', style: 'font-size:.85em' }, 'مع المعلم نور'))),
+      h('div', { class: 'who' }, h('div', { class: 'av' }, s.avatar || st.avatars[0]), h('div', null, h('b', null, st.name), h('div', { class: 'subtle', style: 'font-size:.85em' }, 'مع المعلم خالد'))),
       h('span', { class: 'pill', title: 'أيام متتالية' }, '🔥 ' + s.streak.count),
       h('span', { class: 'pill', 'data-stars': '' }, '⭐ ' + s.stars),
       h('button', { class: 'icon-btn', 'aria-label': 'ولي الأمر', onclick: async () => { if (await askPin()) showParent(); } }, '⚙️')));
     const msg = allDone ? 'أتممت المراحل الثلاث! أنت بطل حقيقي 🏆' : r ? `توقفنا في: ${unitTitle(nu)} (الخطوة ${r.step + 1} من ${r.acts.length})` : (nu.index === 0 ? 'هيا نبدأ أول درس!' : `التالي: ${unitTitle(nu)}`);
     w.append(h('div', { class: 'greet' }, owl('a-bob'),
-      h('div', null, h('h2', null, `أهلاً ${st.name}! 👋`), h('p', null, allDone ? 'المرحلة الرابعة قادمة قريباً بإذن الله.' : 'أنا معلمك نور، جاهز لدرس جديد؟'),
+      h('div', null, h('h2', null, `أهلاً ${st.name}! 👋`), h('p', null, allDone ? 'المرحلة الرابعة قادمة قريباً بإذن الله.' : 'أنا معلمك خالد، جاهز لدرس جديد؟'),
         allDone ? null : h('button', { class: 'btn big sun', onclick: () => { SP.unlock(); runUnit(nu.key); } }, r ? '▶ أكمل من حيث توقفت' : nu.index === 0 ? '🚀 ابدأ التعلم' : '▶ تابع التعلم'),
         h('div', { class: 'next-info' }, msg))));
     const cards = h('div', { class: 'stage-cards' });
@@ -1403,7 +1403,7 @@
   function reportText(st, data) {
     const prev = S.state; S.state = data;
     const m = S.mastery(), lines = [];
-    lines.push(`📘 تقرير المعلم نور — ${st.name}`);
+    lines.push(`📘 تقرير المعلم خالد — ${st.name}`);
     lines.push(`📅 ${new Date().toLocaleDateString('ar-SA')}`);
     lines.push(`✅ نسبة الإنجاز: ${pct(S.completion())}`);
     lines.push(`🎯 نسبة الإتقان العامة: ${pct(m.overall)}`);
@@ -1453,7 +1453,7 @@
     w.append(h('div', { class: 'card', style: 'margin-top:16px' }, h('h3', { class: 'h' }, '💾 النسخة الاحتياطية'),
       h('p', { class: 'subtle', style: 'margin-top:0' }, 'احفظ رمز التقدم في مكان آمن (مثل رسالة لنفسك في واتساب). إذا تغيّر الجهاز أو حُذفت البيانات، الصق الرمز هنا ليعود التقدم كما كان.'),
       h('div', { class: 'btn-row', style: 'justify-content:flex-start' },
-        h('button', { class: 'btn', onclick: () => shareText(`رمز تقدّم ${cur.name} في المعلم نور:\n` + S.exportCode()) }, '📤 تصدير رمز التقدم'),
+        h('button', { class: 'btn', onclick: () => shareText(`رمز تقدّم ${cur.name} في المعلم خالد:\n` + S.exportCode()) }, '📤 تصدير رمز التقدم'),
         h('button', { class: 'btn ghost', onclick: () => { const t = codeBox.value.match(/NOUR1-[A-Za-z0-9+/=]+/); try { const sid = S.importCode(t ? t[0] : codeBox.value); S.open(sid); S.settings.owner = sid; S.saveSettings(); toast('تمت استعادة التقدم ✅'); showHome(); } catch (e) { toast('الرمز غير صحيح ❌'); } } }, '📥 استعادة')),
       codeBox));
     w.append(h('div', { class: 'card', style: 'margin-top:16px' }, h('h3', { class: 'h' }, '👥 الجهاز والطالب'),

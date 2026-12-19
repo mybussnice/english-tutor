@@ -38,7 +38,7 @@ P.retry.forEach((t, i) => add(`ar/retry-${i}.mp3`, t, AR, '-5%'));
 Object.entries(P.stepIntro).forEach(([k, t]) => add(`ar/step-${k}.mp3`, t, AR, '-5%'));
 ['lessonDone', 'quizPass', 'quizFail', 'stagePass', 'welcomeBack'].forEach(k => add(`ar/${k}.mp3`, P[k], AR, '-5%'));
 D.students.forEach(st => {
-  add(`ar/hello-${st.id}.mp3`, `أهلاً ${st.name}! أنا معلمك نور، وسأرافقك في رحلة تعلّم الإنجليزية خطوة بخطوة`, AR, '-5%');
+  add(`ar/hello-${st.id}.mp3`, `أهلاً ${st.name}! أنا معلمك خالد، وسأرافقك في رحلة تعلّم الإنجليزية خطوة بخطوة`, AR, '-5%');
   add(`ar/back-${st.id}.mp3`, `أهلاً بعودتك يا ${st.name}! هيا نكمل من حيث توقفنا`, AR, '-5%');
 });
 add('ar/stage1-intro.mp3', 'في المرحلة الأولى سنتعلم الحروف الإنجليزية: اسم كل حرف وصوته، ونقرأ كلمات بسيطة', AR, '-5%');

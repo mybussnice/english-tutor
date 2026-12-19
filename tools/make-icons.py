@@ -1,4 +1,4 @@
-# يرسم أيقونة البومة (المعلم نور)
+# يرسم أيقونة البومة (المعلم خالد)
 from PIL import Image, ImageDraw
 import os
 S = 1024
